@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animations</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            background-color: orange;
+            margin: 50px auto;
+            transition: transform 0.5s;
+        }
+
+        .box:hover {
+            transform: rotate(15deg) scale(1.2);
+        }
+
+        .circle {
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            border-radius: 50%;
+            margin: 40px auto;
+            animation: move 3s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-100px);
+            }
+
+            to {
+                transform: translateX(100px);
+            }
+        }
+
+        .card {
+            width: 200px;
+            padding: 20px;
+            margin: auto;
+            background-color: lightblue;
+            transition: all 0.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Transforms and Animations</h1>
+
+    <h2>Hover Transform</h2>
+    <div class="box"></div>
+
+    <h2>Keyframe Animation</h2>
+    <div class="circle"></div>
+
+    <h2>Hover Card</h2>
+    <div class="card">
+        <h3>My Card</h3>
+        <p>Hover to see animation.</p>
+    </div>
+
+</body>
+</html>

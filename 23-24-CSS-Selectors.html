@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+
+    <style>
+        /* Element Selector */
+        h1 {
+            color: blue;
+        }
+
+        /* Class Selector */
+        .box {
+            background-color: lightblue;
+            padding: 15px;
+        }
+
+        /* ID Selector */
+        #special {
+            color: red;
+        }
+
+        /* Group Selector */
+        h2, p {
+            font-family: Arial;
+        }
+
+        /* Universal Selector */
+        * {
+            margin: 5px;
+        }
+
+        /* Descendant Selector */
+        div p {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Selectors</h1>
+
+    <h2>Element Selector</h2>
+
+    <div class="box">
+        <p>This uses a class selector.</p>
+        <p>Descendant selector example.</p>
+    </div>
+
+    <h2 id="special">ID Selector</h2>
+
+    <p>Group selector example.</p>
+
+</body>
+</html>
